@@ -294,9 +294,9 @@ Through this project, I gained practical experience in:
 
 ## Project Files
 
-📁 SQL Script File
+📊 [Project Presentation (PPT)](https://github.com/kiruthika-citharanjan/NutritionClinicDB/blob/main/SQL%20DB-PROJECT.pptx)
 
-📁 Project Presentation (PPT)
+📄 [SQL Script](https://github.com/kiruthika-citharanjan/NutritionClinicDB/blob/main/Sql%20Project.sql)
 
 ---
 
